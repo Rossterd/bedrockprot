@@ -1,0 +1,6 @@
+name: BedrockProt
+main: nl.rossk.bedrockprot.BedrockProtAddon
+version: 1.0.0
+api-version: 3.7.1
+authors: Ross
+depend: BSkyBlock
